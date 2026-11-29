@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STATION 40.4 - The Last Signal</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+
+    <main class="station">
+
+        <header>
+            <h1>STATION 40.4</h1>
+            <p class="subtitle">THE LAST TRANSMISSION</p>
+        </header>
+
+        <section class="message">
+            <p class="status">⚠ SIGNAL LOST</p>
+
+            <h2>404 - PAGE NOT FOUND</h2>
+
+            <p>
+                This destination does not exist.
+                But someone is still transmitting...
+            </p>
+        </section>
+
+        <section class="radio">
+            <p class="radio-label">CURRENT FREQUENCY</p>
+
+            <div class="frequency" id="frequency">40.10 <span>MHz</span></div>
+
+            <input type="range" id="dial" min="0" max="100" value="10">
+
+            <button id="tuneButton">TUNE THE RADIO</button>
+
+            <p id="transmission" aria-live="polite">
+                Waiting for a signal...</p>
+               <p class="secret-clue" id="secretClue" hidden>
+    Something is hidden beneath the receiver... CLICK HERE
+</p>
+
+<p id="finalSecret" hidden>
+    TRANSMISSION LOG 001: If you found this message, you were never truly lost.
+</p>
+        </section>
+
+        <footer>
+            <a href="/">RETURN HOME ↗</a>
+            <p>END OF TRANSMISSION</p>
+        </footer>
+
+    </main>
+
+    <script src="/script.js"></script>
+</body>
+</html>

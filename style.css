@@ -1,0 +1,225 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: #12090c;
+    color: #f1e6d6;
+    font-family: Georgia, serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+}
+
+.station {
+    width: 100%;
+    max-width: 650px;
+    border: 1px solid #684044;
+    padding: 45px 30px;
+    text-align: center;
+    background: #1b1013;
+    box-shadow: 0 0 40px rgba(255, 92, 97, 0.08);
+}
+
+header h1 {
+    color: #ff5c61;
+    font-size: 36px;
+    letter-spacing: 5px;
+}
+
+.subtitle {
+    color: #a99a8e;
+    letter-spacing: 4px;
+    font-size: 12px;
+    margin-top: 10px;
+}
+
+.message {
+    margin: 55px 0 40px;
+}
+
+.status {
+    color: #ff5c61;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.message h2 {
+    font-size: 27px;
+    margin-bottom: 20px;
+}
+
+.message p:last-child {
+    color: #b9aa9d;
+    line-height: 1.7;
+}
+
+.radio {
+    border: 1px solid #684044;
+    padding: 30px 20px;
+    background: #12090c;
+}
+
+.radio-label {
+    color: #a99a8e;
+    letter-spacing: 3px;
+    font-size: 12px;
+}
+
+.frequency {
+    color: #9dff7a;
+    font-size: 55px;
+    margin: 20px 0;
+    text-shadow: 0 0 15px #9dff7a;
+}
+
+.frequency span {
+    font-size: 20px;
+}
+
+input[type="range"] {
+    width: 85%;
+    accent-color: #ff5c61;
+    cursor: pointer;
+    margin-bottom: 25px;
+}
+
+button {
+    display: block;
+    margin: auto;
+    padding: 14px 25px;
+    background: #ff5c61;
+    color: #12090c;
+    border: none;
+    font-weight: bold;
+    letter-spacing: 2px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #f1e6d6;
+}
+
+#transmission {
+    color: #9dff7a;
+    margin-top: 25px;
+    min-height: 25px;
+    line-height: 1.6;
+}
+
+footer {
+    margin-top: 40px;
+}
+
+footer a {
+    color: #ff5c61;
+    text-decoration: none;
+    letter-spacing: 2px;
+}
+
+footer p {
+    color: #756761;
+    font-size: 11px;
+    margin-top: 20px;
+    letter-spacing: 3px;
+}
+
+@media (max-width: 480px) {
+    .station {
+        padding: 30px 15px;
+    }
+
+    header h1 {
+        font-size: 27px;
+    }
+
+    .message h2 {
+        font-size: 22px;
+    }
+
+    .frequency {
+        font-size: 43px;
+    }
+}
+.secret-clue {
+    color: #8aff8a;
+    cursor: pointer;
+    text-align: center;
+    margin-top: 20px;
+    text-shadow: 0 0 8px #39ff39;
+}
+
+.secret-clue:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+#finalSecret {
+    color: #8aff8a;
+    text-align: center;
+    margin-top: 15px;
+    padding: 12px;
+    border: 1px solid #39ff39;
+    background: rgba(0, 255, 0, 0.05);
+    line-height: 1.6;
+}
+/* Cinematic atmosphere */
+body {
+    background:
+        radial-gradient(ellipse at center, #32151b 0%, #12090c 70%);
+}
+
+/* Radio station glow */
+.station {
+    border: 1px solid rgba(255, 92, 97, 0.5);
+    box-shadow:
+        0 0 25px rgba(255, 50, 60, 0.12),
+        inset 0 0 30px rgba(255, 50, 60, 0.04);
+}
+
+/* Radio signal animation */
+.frequency {
+    animation: signalGlow 2s infinite alternate;
+}
+
+@keyframes signalGlow {
+    from {
+        text-shadow: 0 0 8px #9dff7a;
+    }
+    to {
+        text-shadow: 0 0 25px #9dff7a,
+                     0 0 45px rgba(157, 255, 122, 0.5);
+    }
+}
+
+/* Button effect */
+button {
+    transition: 0.3s ease;
+    box-shadow: 0 0 12px rgba(255, 92, 97, 0.2);
+}
+
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(255, 92, 97, 0.5);
+}
+
+/* Secret transmission */
+#finalSecret {
+    animation: revealSignal 1s ease-in-out;
+}
+
+@keyframes revealSignal {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

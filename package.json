@@ -1,0 +1,16 @@
+{
+  "name": "station-40.4",
+  "version": "1.0.0",
+  "description": "An interactive horror-themed 404 experience with a mysterious radio transmission.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["404", "hackathon", "interactive", "horror"],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
