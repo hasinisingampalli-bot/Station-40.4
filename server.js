@@ -9,6 +9,9 @@ const PORT = process.env.PORT || 3000;
 app.get("/style.css", (req, res) => {
     res.sendFile(path.join(__dirname, "style.css"));
 });
+app.get("/photo1.jpg.jpeg", (req, res) => {
+    res.sendFile(path.join(__dirname, "photo1.jpg.jpeg"));
+});
 
 // Serve JavaScript
 app.get("/script.js", (req, res) => {

@@ -39,4 +39,10 @@ secretClue.addEventListener("click", function () {
 
     }
 });
+const cursorGlow = document.querySelector(".cursor-glow");
+
+document.addEventListener("mousemove", (e) => {
+    cursorGlow.style.left = e.clientX - 9 + "px";
+    cursorGlow.style.top = e.clientY - 9 + "px";
+});
 

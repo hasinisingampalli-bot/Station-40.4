@@ -1,18 +1,24 @@
 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#071312">
     <title>STATION 40.4 - The Last Signal</title>
     <link rel="stylesheet" href="/style.css">
 </head>
 
 <body>
+    <div class="cursor-glow" aria-hidden="true"></div>
+    <div class="lightning" aria-hidden="true"></div>
+    <div class="scanlines" aria-hidden="true"></div>
 
     <main class="station">
 
         <header>
+            <p class="station-tag">TRANSMISSION #0404 // UNKNOWN ORIGIN</p>
             <h1>STATION 40.4</h1>
             <p class="subtitle">THE LAST TRANSMISSION</p>
         </header>
@@ -29,32 +35,54 @@
         </section>
 
         <section class="radio">
-            <p class="radio-label">CURRENT FREQUENCY</p>
 
-            <div class="frequency" id="frequency">40.10 <span>MHz</span></div>
+            <p class="radio-label">◉ CURRENT FREQUENCY ◉</p>
 
-            <input type="range" id="dial" min="0" max="100" value="10">
+            <div class="frequency" id="frequency">
+                40.10 <span>MHz</span>
+            </div>
 
-            <button id="tuneButton">TUNE THE RADIO</button>
+            <label for="dial" class="dial-label">
+                SEARCH FOR THE LAST SIGNAL
+            </label>
+
+            <input
+                type="range"
+                id="dial"
+                min="0"
+                max="100"
+                value="10"
+                aria-label="Tune the radio frequency"
+            >
+
+            <button id="tuneButton">
+                ◉ TUNE THE RADIO
+            </button>
 
             <p id="transmission" aria-live="polite">
-                Waiting for a signal...</p>
-               <p class="secret-clue" id="secretClue" hidden>
-    Something is hidden beneath the receiver... CLICK HERE
-</p>
+                Waiting for a signal...
+            </p>
 
-<p id="finalSecret" hidden>
-    TRANSMISSION LOG 001: If you found this message, you were never truly lost.
-</p>
+            <p class="secret-clue" id="secretClue" hidden>
+                ◈ Something is hidden beneath the receiver...
+                CLICK HERE
+            </p>
+
+            <p id="finalSecret" hidden>
+                TRANSMISSION LOG 001:
+                If you found this message, you were never truly lost.
+            </p>
+
         </section>
 
         <footer>
-            <a href="/">RETURN HOME ↗</a>
-            <p>END OF TRANSMISSION</p>
+            <a href="/">⌂ RETURN HOME ↗</a>
+            <p>END OF TRANSMISSION // 40.4 MHz</p>
         </footer>
 
     </main>
 
     <script src="/script.js"></script>
+
 </body>
 </html>
